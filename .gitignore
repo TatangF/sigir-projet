@@ -1,0 +1,18 @@
+# Environnement virtuel
+routier/
+venv/
+.env
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Dataset (trop lourd pour GitHub)
+car_plate_dataset/
+
+# Dossier des factures générées
+factures_pdf/
+
+# Système
+.DS_Store
+Thumbs.db
